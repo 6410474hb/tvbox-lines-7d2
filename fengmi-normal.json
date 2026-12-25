@@ -1,0 +1,40 @@
+{
+ "sites": [
+  {
+   "key": "fengmi-normal-0",
+   "name": "4K-AV",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/fengmi-normal/4K-AV.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "fengmi-normal-1",
+   "name": "HQread影视",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/fengmi-normal/HQread%E5%BD%B1%E8%A7%86.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "fengmi-normal-2",
+   "name": "官方聚合",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/fengmi-normal/%E5%AE%98%E6%96%B9%E8%81%9A%E5%90%88.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "fengmi-normal-3",
+   "name": "抖音短剧",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/fengmi-normal/%E6%8A%96%E9%9F%B3%E7%9F%AD%E5%89%A7.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  }
+ ]
+}
