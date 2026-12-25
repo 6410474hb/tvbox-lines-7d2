@@ -5849,6 +5849,69 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "ok-adult-650_js",
+   "name": "[影¹⁸]GetAV JS",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/ok-adult/%5B%E5%BD%B1%C2%B9%E2%81%B8%5DGetAV.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "ok-adult-651_js",
+   "name": "[影¹⁸]Missav JS",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/ok-adult/%5B%E5%BD%B1%C2%B9%E2%81%B8%5DMissav.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "ok-adult-652_js",
+   "name": "[影¹⁸]杏吧资源 JS",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/ok-adult/%5B%E5%BD%B1%C2%B9%E2%81%B8%5D%E6%9D%8F%E5%90%A7%E8%B5%84%E6%BA%90.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "ok-adult-653_js",
+   "name": "[影¹⁸]极品资源 JS",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/ok-adult/%5B%E5%BD%B1%C2%B9%E2%81%B8%5D%E6%9E%81%E5%93%81%E8%B5%84%E6%BA%90.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "ok-adult-654_js",
+   "name": "[影¹⁸]麻豆 JS",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/ok-adult/%5B%E5%BD%B1%C2%B9%E2%81%B8%5D%E9%BA%BB%E8%B1%86.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "ok-adult-655_js",
+   "name": "[直¹⁸]半糖直播 JS",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/ok-adult/%5B%E7%9B%B4%C2%B9%E2%81%B8%5D%E5%8D%8A%E7%B3%96%E7%9B%B4%E6%92%AD.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "ok-adult-656_js",
+   "name": "[直¹⁸]直播聚合 JS",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/6410474hb/tvbox-lines-7d2/main/ok-adult/%5B%E7%9B%B4%C2%B9%E2%81%B8%5D%E7%9B%B4%E6%92%AD%E8%81%9A%E5%90%88.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   }
  ]
 }
